@@ -10,12 +10,6 @@
 ## Power Architecture
 USB → MCP73831 → Li-ion Battery → 3.3V LDO → System
 
-## System Block Diagram
-![System Block Diagram](docs/block_diagram.png)
-
-## Power Flow
-![Power Flow Diagram](docs/power_flow.png)
-
 
 ## Hardware
 - MCU: nRF52832
